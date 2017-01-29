@@ -1,0 +1,1 @@
+<img src="https://raw.githubusercontent.com/ashok-cs/alice3/master/SetupScene/adjust%20Properties%20with%20OneShot%20methods.gif"/>
